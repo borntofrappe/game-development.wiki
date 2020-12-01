@@ -7,6 +7,8 @@ From [CS50 introductory course](https://www.youtube.com/playlist?list=PLWKjhJtqV
 - [Dreadhall](https://youtu.be/MOqpJp5ZyDE)
 - [Portal](https://youtu.be/359zcpybgIM) 
 
+---
+
 More games:
 
 |Title|Inspiration|

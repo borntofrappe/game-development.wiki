@@ -9,7 +9,7 @@ From [CS50 introductory course](https://www.youtube.com/playlist?list=PLWKjhJtqV
 
 ---
 
-More games:
+From somewhere else:
 
 |Title|Inspiration|
 |---|---|

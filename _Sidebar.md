@@ -13,7 +13,6 @@ From somewhere else:
 
 |Title|Inspiration|
 |---|---|
-|Asterion|Mazes|
-|Bang Bang|Windows 3|
+|Bouldy|Mazes|
 |Pinball|Box2D|
 |Meteos|Box2D, Match 3|

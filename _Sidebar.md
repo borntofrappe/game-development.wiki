@@ -13,6 +13,5 @@ From somewhere else:
 
 |Title|Inspiration|
 |---|---|
-|Bouldy|Mazes|
 |Pinball|Box2D|
 |Meteos|Box2D, Match 3|

@@ -1,4 +1,4 @@
-In the numbered folders created at the root of the repository I recreate the demos introduced in the [CS50 course](https://www.youtube.com/playlist?list=PLWKjhJtqVAbluXJKKbCIb4xd7fcRkpzoz). I do not consider the code provided in the course, but I try build the games in increments and on my own. That being said, each folder is scheduled to have two working demos:
+In the numbered folders I recreate the demos introduced in [CS50's Intro to Game Development](https://www.youtube.com/playlist?list=PLWKjhJtqVAbluXJKKbCIb4xd7fcRkpzoz). I do not consider the code provided in the course, but I try build the games in increments and on my own. That being said, each folder is scheduled to have two working demos:
 
 - _Final_, replicating the game as shown in the course
 

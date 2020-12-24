@@ -1,4 +1,4 @@
-In the _Games_ folder I practice with the concepts first introduced in the CS50 course. The demos are inspired by the course itself, but also existing games.
+In the `Games` folder I practice with the concepts first introduced in the CS50 course. The demos are inspired by the course itself, but also existing games.
 
 ## A list (in chronological order)
 

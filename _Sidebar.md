@@ -1,6 +1,6 @@
 # Upcoming projects
 
-From [CS50 introductory course](https://www.youtube.com/playlist?list=PLWKjhJtqVAbluXJKKbCIb4xd7fcRkpzoz):
+From the [CS50 introductory course](https://www.youtube.com/playlist?list=PLWKjhJtqVAbluXJKKbCIb4xd7fcRkpzoz):
 
 - [The Legend of Zelda](https://youtu.be/SPAffu3ivIM)
 - [Helicopter](https://youtu.be/smRX1XItAjU)
@@ -9,7 +9,7 @@ From [CS50 introductory course](https://www.youtube.com/playlist?list=PLWKjhJtqV
 
 ---
 
-From somewhere else:
+From a short wishlist:
 
 |Title|Inspiration|
 |---|---|

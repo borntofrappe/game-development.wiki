@@ -13,3 +13,8 @@
 |---|---|
 |Pinball|Box2D|
 |Meteos|Box2D, Match 3|
+|Frogger|Atari 2600|
+|Indy 500|Atari 2600|
+|Combat|Atari 2600|
+|Missile Command|Atari 2600|
+|Venture|Atari 2600|

@@ -1,4 +1,4 @@
-# Milestones
+# Goals
 
 ## GD50
 

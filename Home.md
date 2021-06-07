@@ -8,4 +8,4 @@ In this repository I intend to develop a series of games, starting from [CS50 in
 
 - [Lua](https://www.lua.org/)
 
-- [LOVE2D](http://love2d.org/) version 11.3
+- [LOVE2D](http://love2d.org/)

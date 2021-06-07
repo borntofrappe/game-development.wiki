@@ -1,13 +1,14 @@
-_Please note_: the repository includes only games developed with Lua & Love2D, but the course introduces a different stack starting from `08 - 3D Helicopter`. I'll be sure to update the page as needed.
+_Please note_: at the time of writing, all games are developed with Lua language and the LOVE2D engine. The course later introduces a different stack, and I'll be sure to update the instruction as needed.
 
-## Lua & Love2D
+LOVE2D executes the code in a `main.lua` file. Provided you have installed the engine, you can run a game in different ways:
 
-Provided you have love2D installed, launch the games from the command line with the following instruction:
+1. from the command line refer to the executable `love.exe` and the folder which includes `main.lua`
 
-```bash
-"C:\Program Files\LOVE\love.exe" "C:\Desktop\game-development\07 Pokemon\Pokemon — Final"
-```
+   ```bash
+   # "path to love.exe" "path to folder with main.lua"
+   "C:\Program Files\LOVE\love.exe" "C:\Desktop\game-development\07 Pokemon\Pokemon — Final"
+   ```
 
-The first string describes the location of the executable behind love2D, and the second string details the folder with the customary `main.lua` file.
+2. with the mouse cursor drag the folder which includes `main.lua` on top of the executable `love.exe`
 
-Alternatively, run the games by dragging the folder containing `main.lua` on top of the file describing `love.exe` itself.
+With VSCode you can also install the extension [love-launcher](https://marketplace.visualstudio.com/items?itemName=JanW.love-launcher), which allows to run the game from the editor itself.

@@ -1,0 +1,1 @@
+In the `Practice` folder I take the lessons learned in [CS50's Intro to Game Development](https://www.youtube.com/playlist?list=PLWKjhJtqVAbluXJKKbCIb4xd7fcRkpzoz) to create additional games.

@@ -11,3 +11,7 @@ Flappy bird included as an easter egg in the lollipop version of android operati
 ## [Asteroids](https://github.com/borntofrappe/game-development/tree/master/Practice/Asteroids)
 
 Classic arcade game with shapes and transformations from the `love.graphics` module.
+
+## [Snake](https://github.com/borntofrappe/game-development/tree/master/Practice/Snake)
+
+Popular mobile game with lua object-oriented programming, tables and metatables.

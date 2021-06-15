@@ -4,14 +4,22 @@ In the `Practice` folder I take the lessons learned in [CS50's Intro to Game Dev
 
 Pong with touch controls.
 
+![A few frames from the assignment for "Touch Pong"](https://github.com/borntofrappe/game-development/blob/master/Showcase/touch-pong.gif)
+
 ## [Bouncing Android](https://github.com/borntofrappe/game-development/tree/master/Practice/Bouncing%20Android)
 
 Flappy bird included as an easter egg in the lollipop version of android operating system.
+
+![A few frames from the assignment for "Bouncing Android"](https://github.com/borntofrappe/game-development/blob/master/Showcase/bouncing-android.gif)
 
 ## [Asteroids](https://github.com/borntofrappe/game-development/tree/master/Practice/Asteroids)
 
 Classic arcade game with shapes and transformations from the `love.graphics` module.
 
+![A few frames from the assignment for "Asteroids"](https://github.com/borntofrappe/game-development/blob/master/Showcase/asteroids.gif)
+
 ## [Snake](https://github.com/borntofrappe/game-development/tree/master/Practice/Snake)
 
 Popular mobile game with lua object-oriented programming, tables and metatables.
+
+![A few frames from the assignment for "Snake"](https://github.com/borntofrappe/game-development/blob/master/Showcase/snake.gif)

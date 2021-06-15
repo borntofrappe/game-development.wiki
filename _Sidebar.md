@@ -4,7 +4,7 @@
 
 - [x] Pong
 - [x] Flappy Bird
-- [ ] Breakout
+- [x] Breakout
 - [ ] Match Three
 - [ ] Super Mario Bros
 - [ ] Angry Birds

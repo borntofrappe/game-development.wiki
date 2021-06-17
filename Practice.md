@@ -23,3 +23,9 @@ Classic arcade game with shapes and transformations from the `love.graphics` mod
 Popular mobile game with lua object-oriented programming, tables and metatables.
 
 ![A few frames from the assignment for "Snake"](https://github.com/borntofrappe/game-development/blob/master/Showcase/snake.gif)
+
+## [Match Memory](https://github.com/borntofrappe/game-development/tree/master/Practice/Match%20Memory)
+
+Match cards in pairs, starting from a spritesheet and selecting a level from a makeshift menu.
+
+![A few frames from the assignment for "Match Memory"](https://github.com/borntofrappe/game-development/blob/master/Showcase/match-memory.gif)

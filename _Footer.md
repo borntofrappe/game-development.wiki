@@ -1,1 +1,0 @@
-![github.com/borntofrappe/game-development](https://github.com/borntofrappe/game-development/blob/master/banner.svg)

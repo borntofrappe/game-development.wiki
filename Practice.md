@@ -35,3 +35,9 @@ Match cards in pairs, starting from a spritesheet and selecting a level from a m
 Tetris inspired by its Game Boy version.
 
 ![A few frames from the game "Tetris"](https://github.com/borntofrappe/game-development/blob/master/Showcase/tetris.gif)
+
+## [Minesweeper](https://github.com/borntofrappe/game-development/tree/master/Practice/Minesweeper)
+
+Minesweeper from a coding challenge and an Android application.
+
+![A few frames from the game "Minesweeper"](https://github.com/borntofrappe/game-development/blob/master/Showcase/minesweeper.gif)

@@ -1,11 +1,11 @@
-# Goals
+# GD50
 
 ## Review
 
 - [x] Pong
 - [x] Flappy Bird
 - [x] Breakout
-- [ ] Match Three
+- [x] Match Three
 - [ ] Super Mario Bros
 - [ ] Angry Birds
 - [ ] Pokemon

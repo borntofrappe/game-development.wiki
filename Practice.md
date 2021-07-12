@@ -50,6 +50,12 @@ Simulate Conway's game of life with an interactive grid.
 
 ## [Space Debris](https://github.com/borntofrappe/game-development/tree/master/Practice/Space%20Debris)
 
-Lift a spaceship vertically to avoid incoming obstacles
+Lift a spaceship vertically to avoid incoming obstacles.
 
 ![A few frames from the game "Space Debris"](https://github.com/borntofrappe/game-development/blob/master/Showcase/space-debris.gif)
+
+## [Surround](https://github.com/borntofrappe/game-development/tree/master/Practice/Surround)
+
+A game for two players, filling the playing area in split screen.
+
+![A few frames from the game "Surround"](https://github.com/borntofrappe/game-development/blob/master/Showcase/surround.gif)

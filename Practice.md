@@ -59,3 +59,9 @@ Lift a spaceship vertically to avoid incoming obstacles.
 A game for two players, filling the playing area in split screen.
 
 ![A few frames from the game "Surround"](https://github.com/borntofrappe/game-development/blob/master/Showcase/surround.gif)
+
+## [Space Invaders](https://github.com/borntofrappe/game-development/tree/master/Practice/Space%20Invaders)
+
+Shoot a series of incoming invaders conveniently staggering their motion.
+
+![A few frames from the game "Space Invaders"](https://github.com/borntofrappe/game-development/blob/master/Showcase/space-invaders.gif)

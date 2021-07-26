@@ -7,7 +7,7 @@
 - [x] Breakout
 - [x] Match Three
 - [ ] Super Mario Bros
-- [ ] Angry Birds
+- [x] Angry Birds
 - [ ] Pokemon
 
 ## Recreate

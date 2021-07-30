@@ -71,3 +71,15 @@ Shoot a series of incoming invaders conveniently staggering their motion.
 Complete a puzzle by populating a grid from a series of hints.
 
 ![A few frames from the game "Picross"](https://github.com/borntofrappe/game-development/blob/master/Showcase/picross.gif)
+
+## [Whirlybird](https://github.com/borntofrappe/game-development/tree/master/Practice/Whirlybird)
+
+Bounce on a series of platforms in an endless quest to the top.
+
+![A few frames from the game "Whirlybird"](https://github.com/borntofrappe/game-development/blob/master/Showcase/whirlybird.gif)
+
+## [Minigames Box](https://github.com/borntofrappe/game-development/tree/master/Practice/Minigames%20Box)
+
+Resolve a series of physics-based minigames within a time limit.
+
+![A few frames from the game "Minigames Box"](https://github.com/borntofrappe/game-development/blob/master/Showcase/minigames-box.gif)

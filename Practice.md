@@ -83,3 +83,9 @@ Bounce on a series of platforms in an endless quest to the top.
 Resolve a series of physics-based minigames within a time limit.
 
 ![A few frames from the game "Minigames Box"](https://github.com/borntofrappe/game-development/blob/master/Showcase/minigames-box.gif)
+
+## [Pockets](https://github.com/borntofrappe/game-development/tree/master/Practice/Pockets)
+
+Try to pocket every single colorful ball in a physics-based game of pool.
+
+![A few frames from the game "Pockets"](https://github.com/borntofrappe/game-development/blob/master/Showcase/pockets.gif)

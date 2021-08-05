@@ -89,3 +89,9 @@ Resolve a series of physics-based minigames within a time limit.
 Try to pocket every single colorful ball in a physics-based game of pool.
 
 ![A few frames from the game "Pockets"](https://github.com/borntofrappe/game-development/blob/master/Showcase/pockets.gif)
+
+## [Lunar Lander](https://github.com/borntofrappe/game-development/tree/master/Practice/Lunar%20Lander)
+
+Safely land a module on one of the platforms interspersed in the jagged terrain.
+
+![A few frames from the game "Pockets"](https://github.com/borntofrappe/game-development/blob/master/Showcase/lunar-lander.gif)

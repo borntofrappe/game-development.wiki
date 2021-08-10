@@ -95,3 +95,9 @@ Try to pocket every single colorful ball in a physics-based game of pool.
 Safely land a module on one of the platforms interspersed in the jagged terrain.
 
 ![A few frames from the game "Pockets"](https://github.com/borntofrappe/game-development/blob/master/Showcase/lunar-lander.gif)
+
+## [Target Practice](https://github.com/borntofrappe/game-development/tree/master/Practice/Target%20Practice)
+
+Set velocity, angle, and fire a cannonball toward a distant target.
+
+![A few frames from the game "Target Practice"](https://github.com/borntofrappe/game-development/blob/master/Showcase/target-practice.gif)

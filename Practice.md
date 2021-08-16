@@ -101,3 +101,9 @@ Safely land a module on one of the platforms interspersed in the jagged terrain.
 Set velocity, angle, and fire a cannonball toward a distant target.
 
 ![A few frames from the game "Target Practice"](https://github.com/borntofrappe/game-development/blob/master/Showcase/target-practice.gif)
+
+## [Missile Command](https://github.com/borntofrappe/game-development/tree/master/Practice/Missile%20Command)
+
+Defend a few structures from incoming ballistic missiles.
+
+![A few frames from the game "Missile Command"](https://github.com/borntofrappe/game-development/blob/master/Showcase/missile-command.gif)

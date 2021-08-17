@@ -1,6 +1,4 @@
-Welcome to the game-development wiki!
-
-The goal of this repository is rather simple: learn about game development with practice, practice and more practice.
+The goal of this repository is straightforward: learn about game development with practice, practice and more practice.
 
 ## CS50 Games
 

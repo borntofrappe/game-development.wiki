@@ -92,7 +92,7 @@ Play pong with touch controls and with two players.
 <details>
 <summary>A few frames from the game <i>Touch Pong</i></summary>
 
-![](https://github.com/borntofrappe/game-development/blob/master/Showcase/touch-pong.gif)
+![](https://github.com/borntofrappe/game-development/blob/master/Practice/Touch%20Pong/touch-pong.gif)
 
 </details>
 
@@ -103,7 +103,7 @@ Bounce an android in the gap created by a few lollipops.
 <details>
 <summary>A few frames from the game <i>Bouncing Android</i></summary>
 
-![](https://github.com/borntofrappe/game-development/blob/master/Showcase/bouncing-android.gif)
+![](https://github.com/borntofrappe/game-development/blob/master/Practice/Bouncing%20Android/bouncing-android.gif)
 
 </details>
 
@@ -114,7 +114,7 @@ Avoid and destroy asteroids.
 <details>
 <summary>A few frames from the game <i>Asteroids</i></summary>
 
-![](https://github.com/borntofrappe/game-development/blob/master/Showcase/asteroids.gif)
+![](https://github.com/borntofrappe/game-development/blob/master/Practice/Asteroids/asteroids.gif)
 
 </details>
 
@@ -125,7 +125,7 @@ Pick up pellets of food to grow in size.
 <details>
 <summary>A few frames from the game <i>Snake</i></summary>
 
-![](https://github.com/borntofrappe/game-development/blob/master/Showcase/snake.gif)
+![](https://github.com/borntofrappe/game-development/blob/master/Practice/Snake/snake.gif)
 
 </details>
 
@@ -136,7 +136,7 @@ Match cards in pairs.
 <details>
 <summary>A few frames from the game <i>Match Memory</i></summary>
 
-![](https://github.com/borntofrappe/game-development/blob/master/Showcase/match-memory.gif)
+![](https://github.com/borntofrappe/game-development/blob/master/Practice/Match%20Memory/match-memory.gif)
 
 </details>
 
@@ -147,7 +147,7 @@ Play tetris, potentially without end.
 <details>
 <summary>A few frames from the game <i>Tetris</i></summary>
 
-![](https://github.com/borntofrappe/game-development/blob/master/Showcase/tetris.gif)
+![](https://github.com/borntofrappe/game-development/blob/master/Practice/Tetris/tetris.gif)
 
 </details>
 
@@ -158,7 +158,7 @@ Avoid mines with a series of hints.
 <details>
 <summary>A few frames from the game <i>Minesweeper</i></summary>
 
-![](https://github.com/borntofrappe/game-development/blob/master/Showcase/minesweeper.gif)
+![](https://github.com/borntofrappe/game-development/blob/master/Practice/Minesweeper/minesweeper.gif)
 
 </details>
 
@@ -169,7 +169,7 @@ Simulate Conway's game of life with an interactive grid.
 <details>
 <summary>A few frames from the demo <i>Game of Life</i></summary>
 
-![](https://github.com/borntofrappe/game-development/blob/master/Showcase/game-of-life.gif)
+![](https://github.com/borntofrappe/game-development/blob/master/Practice/Game%20of%20Life/game-of-life.gif)
 
 </details>
 
@@ -180,7 +180,7 @@ Lift a spaceship vertically to avoid incoming obstacles.
 <details>
 <summary>A few frames from the game <i>Space Debris</i></summary>
 
-![](https://github.com/borntofrappe/game-development/blob/master/Showcase/space-debris.gif)
+![](https://github.com/borntofrappe/game-development/blob/master/Practice/Space%20Debris/space-debris.gif)
 
 </details>
 
@@ -191,7 +191,7 @@ A game for two players, filling the playing area in split screen.
 <details>
 <summary>A few frames from the game <i>Surround</i></summary>
 
-![](https://github.com/borntofrappe/game-development/blob/master/Showcase/surround.gif)
+![](https://github.com/borntofrappe/game-development/blob/master/Practice/Surround/surround.gif)
 
 </details>
 
@@ -202,7 +202,7 @@ Shoot a series of incoming invaders conveniently staggering their motion.
 <details>
 <summary>A few frames from the game <i>Space Invaders</i></summary>
 
-![](https://github.com/borntofrappe/game-development/blob/master/Showcase/space-invaders.gif)
+![](https://github.com/borntofrappe/game-development/blob/master/Practice/Space%20Invaders/space-invaders.gif)
 
 </details>
 
@@ -213,7 +213,7 @@ Complete a puzzle by populating a grid from a series of hints.
 <details>
 <summary>A few frames from the game <i>Picross</i></summary>
 
-![](https://github.com/borntofrappe/game-development/blob/master/Showcase/picross.gif)
+![](https://github.com/borntofrappe/game-development/blob/master/Practice/Picross/picross.gif)
 
 </details>
 
@@ -224,7 +224,7 @@ Bounce on a series of platforms in an endless quest to the top.
 <details>
 <summary>A few frames from the game <i>Whirlybird</i></summary>
 
-![](https://github.com/borntofrappe/game-development/blob/master/Showcase/whirlybird.gif)
+![](https://github.com/borntofrappe/game-development/blob/master/Practice/Whirlybird/whirlybird.gif)
 
 </details>
 
@@ -235,7 +235,7 @@ Resolve a series of physics-based minigames within a time limit.
 <details>
 <summary>A few frames from the game <i>Minigames Box</i></summary>
 
-![](https://github.com/borntofrappe/game-development/blob/master/Showcase/minigames-box.gif)
+![](https://github.com/borntofrappe/game-development/blob/master/Practice/Minigames%20Box/minigames-box.gif)
 
 </details>
 
@@ -246,7 +246,7 @@ Try to pocket every single colorful ball in a physics-based game of pool.
 <details>
 <summary>A few frames from the game <i>Pockets</i></summary>
 
-![](https://github.com/borntofrappe/game-development/blob/master/Showcase/pockets.gif)
+![](https://github.com/borntofrappe/game-development/blob/master/Practice/Pockets/pockets.gif)
 
 </details>
 
@@ -257,7 +257,7 @@ Safely land a module on one of the platforms interspersed in the jagged terrain.
 <details>
 <summary>A few frames from the game <i>Pockets</i></summary>
 
-![](https://github.com/borntofrappe/game-development/blob/master/Showcase/lunar-lander.gif)
+![](https://github.com/borntofrappe/game-development/blob/master/Practice/Lunar%20Lander/lunar-lander.gif)
 
 </details>
 
@@ -268,7 +268,7 @@ Set velocity, angle, and fire a cannonball toward a distant target.
 <details>
 <summary>A few frames from the game <i>Target Practice</i></summary>
 
-![](https://github.com/borntofrappe/game-development/blob/master/Showcase/target-practice.gif)
+![](https://github.com/borntofrappe/game-development/blob/master/Practice/Target%20Practice/target-practice.gif)
 
 </details>
 
@@ -279,6 +279,6 @@ Defend a few structures from incoming ballistic missiles.
 <details>
 <summary>A few frames from the game <i>Missile Command</i></summary>
 
-![](https://github.com/borntofrappe/game-development/blob/master/Showcase/missile-command.gif)
+![](https://github.com/borntofrappe/game-development/blob/master/Practice/Missile%20Command/missile-command.gif)
 
 </details>

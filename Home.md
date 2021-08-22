@@ -282,3 +282,14 @@ Defend a few structures from incoming ballistic missiles.
 ![](https://github.com/borntofrappe/game-development/blob/master/Practice/Missile%20Command/missile-command.gif)
 
 </details>
+
+### [Grand Prix](https://github.com/borntofrappe/game-development/tree/master/Practice/Grand%20Prix)
+
+Accelerate and avoid slower cars to reach the finish line in record time.
+
+<details>
+<summary>A few frames from the game <i>Grand Prix</i></summary>
+
+![](https://github.com/borntofrappe/game-development/blob/master/Practice/Grand%20Prix/grand-prix.gif)
+
+</details>

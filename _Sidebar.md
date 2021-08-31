@@ -1,5 +1,7 @@
 # Games
 
+Completed games are deleted on the first of each month.
+
 ## CS50
 
 - [ ] [The Legend of Zelda](https://youtu.be/SPAffu3ivIM)
@@ -10,3 +12,5 @@
 ## Practice
 
 - [ ] [Night Driver](https://en.wikipedia.org/wiki/Night_Driver_(video_game))
+
+- [x] [Excavation](https://www.serebii.net/diamondpearl/underground.shtml)

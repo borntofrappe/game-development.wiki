@@ -11,6 +11,16 @@ Completed games are deleted on the first of each month.
 
 ## Practice
 
+- [x] Pockets
+
+- [x] [Lunar Lander](https://en.wikipedia.org/wiki/Lunar_Lander_(video_game_genre))
+
+- [x] Target Practice
+
+- [x] [Missile Command](https://en.wikipedia.org/wiki/Missile_Command)
+
+- [x] [Grand Prix](https://en.wikipedia.org/wiki/Grand_Prix_(video_game))
+
 - [ ] [Night Driver](https://en.wikipedia.org/wiki/Night_Driver_(video_game))
 
 - [x] [Excavation](https://www.serebii.net/diamondpearl/underground.shtml)

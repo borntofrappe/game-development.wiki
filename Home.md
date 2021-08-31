@@ -293,3 +293,14 @@ Accelerate and avoid slower cars to reach the finish line in record time.
 ![](https://github.com/borntofrappe/game-development/blob/master/Practice/Grand%20Prix/grand-prix.gif)
 
 </details>
+
+### [Excavation](https://github.com/borntofrappe/game-development/tree/master/Practice/Excavation)
+
+Dig for treasure in a rather brittle wall.
+
+<details>
+<summary>A few frames from the game <i>Excavation</i></summary>
+
+![](https://github.com/borntofrappe/game-development/blob/master/Practice/Excavation/excavation.gif)
+
+</details>

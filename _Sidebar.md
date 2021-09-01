@@ -22,3 +22,5 @@ Completed games are deleted on the first of each month.
 
 - [ ] [Maze Craze](https://en.wikipedia.org/wiki/Maze_Craze)
 
+- [ ] [Chopper Command](https://en.wikipedia.org/wiki/Chopper_Command)
+

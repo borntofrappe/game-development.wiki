@@ -304,3 +304,14 @@ Dig for treasure in a rather brittle wall.
 ![](https://github.com/borntofrappe/game-development/blob/master/Practice/Excavation/excavation.gif)
 
 </details>
+
+### [Motion Puzzle](https://github.com/borntofrappe/game-development/tree/master/Practice/Motion%20Puzzle)
+
+Swap the animated pieces of a puzzle to restore the original design.
+
+<details>
+<summary>A few frames from the game <i>Motion Puzzle</i></summary>
+
+![](https://github.com/borntofrappe/game-development/blob/master/Practice/Motion%20Puzzle/motion-puzzle.gif)
+
+</details>

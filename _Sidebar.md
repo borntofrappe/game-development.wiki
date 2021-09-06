@@ -18,6 +18,8 @@ Completed games are deleted on the first of each month.
 
 - [ ] [Beserk](https://en.wikipedia.org/wiki/Berzerk_(video_game))
 
+- [x] [Motion Puzzle](https://serebii.net/mini/puzzle/#motion)
+
 - [ ] [Dark Chambers](https://en.wikipedia.org/wiki/Dandy_(video_game))
 
 - [ ] [Maze Craze](https://en.wikipedia.org/wiki/Maze_Craze)

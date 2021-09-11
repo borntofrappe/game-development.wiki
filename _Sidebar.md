@@ -16,7 +16,7 @@ Completed games are deleted on the first of each month.
 
 - [ ] [Night Driver](https://en.wikipedia.org/wiki/Night_Driver_(video_game))
 
-- [ ] [Berzerk](https://en.wikipedia.org/wiki/Berzerk_(video_game))
+- [x] [Berzerk](https://en.wikipedia.org/wiki/Berzerk_(video_game))
 
 - [x] [Motion Puzzle](https://serebii.net/mini/puzzle/#motion)
 

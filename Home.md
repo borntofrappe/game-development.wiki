@@ -315,3 +315,14 @@ Swap the animated pieces of a puzzle to restore the original design.
 ![](https://github.com/borntofrappe/game-development/blob/master/Practice/Motion%20Puzzle/motion-puzzle.gif)
 
 </details>
+
+### [Berzerk](https://github.com/borntofrappe/game-development/tree/master/Practice/Berzerk)
+
+Navigate a series of levels shooting down enemies while avoiding incoming fire and the surrounding walls.
+
+<details>
+<summary>A few frames from the game <i>Berzerk</i></summary>
+
+![](https://github.com/borntofrappe/game-development/blob/master/Practice/Berzerk/berzerk.gif)
+
+</details>

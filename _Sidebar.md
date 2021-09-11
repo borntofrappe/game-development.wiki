@@ -26,3 +26,6 @@ Completed games are deleted on the first of each month.
 
 - [ ] [Chopper Command](https://en.wikipedia.org/wiki/Chopper_Command)
 
+- [ ] Untitled Isometric Game
+
+- [ ] Untitled Shaders Title

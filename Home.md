@@ -326,3 +326,14 @@ Navigate a series of levels shooting down enemies while avoiding incoming fire a
 ![](https://github.com/borntofrappe/game-development/blob/master/Practice/Berzerk/berzerk.gif)
 
 </details>
+
+### [Chrome Dino](https://github.com/borntofrappe/game-development/tree/master/Practice/Chrome%20Dino)
+
+Go the distance and record a high score. Jump and duck to avoid blocking obstacles.
+
+<details>
+<summary>A few frames from the game <i>Chrome Dino</i></summary>
+
+![](https://github.com/borntofrappe/game-development/blob/master/Practice/Chrome%20Dino/chrome-dino.gif)
+
+</details>

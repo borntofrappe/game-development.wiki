@@ -20,6 +20,8 @@ Completed games are deleted on the first of each month.
 
 - [x] [Motion Puzzle](https://serebii.net/mini/puzzle/#motion)
 
+- [x] [Chrome Dino](https://en.wikipedia.org/wiki/Dinosaur_Game)
+
 - [ ] [Dark Chambers](https://en.wikipedia.org/wiki/Dandy_(video_game))
 
 - [ ] [Maze Craze](https://en.wikipedia.org/wiki/Maze_Craze)

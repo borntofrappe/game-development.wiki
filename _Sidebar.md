@@ -16,14 +16,6 @@ Completed games are deleted on the first of each month.
 
 - [ ] [Night Driver](https://en.wikipedia.org/wiki/Night_Driver_(video_game))
 
-- [x] [Berzerk](https://en.wikipedia.org/wiki/Berzerk_(video_game))
-
-- [x] [Motion Puzzle](https://serebii.net/mini/puzzle/#motion)
-
-- [x] [Chrome Dino](https://en.wikipedia.org/wiki/Dinosaur_Game)
-
-- [x] [Minigames Box - Updated](https://github.com/borntofrappe/game-development/tree/master/Practice/Minigames%20Box)
-
 - [ ] [Dark Chambers](https://en.wikipedia.org/wiki/Dandy_(video_game))
 
 - [ ] [Maze Craze](https://en.wikipedia.org/wiki/Maze_Craze)

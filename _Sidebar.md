@@ -14,14 +14,4 @@ Completed games are deleted on the first of each month.
 
 ## Practice
 
-- [ ] [Night Driver](https://en.wikipedia.org/wiki/Night_Driver_(video_game))
-
-- [ ] [Dark Chambers](https://en.wikipedia.org/wiki/Dandy_(video_game))
-
-- [ ] [Maze Craze](https://en.wikipedia.org/wiki/Maze_Craze)
-
-- [ ] [Chopper Command](https://en.wikipedia.org/wiki/Chopper_Command)
-
-- [ ] Untitled Isometric Game
-
-- [ ] Untitled Shaders Title
+- [ ] Pac-Man

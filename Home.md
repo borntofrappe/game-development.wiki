@@ -1,8 +1,8 @@
-The goal of this repository is straightforward: learn about game development with practice, practice and more practice.
+Game development through practice, practice and more practice.
 
 ## CS50 Games
 
-[CS50's Introduction to Game Development](https://youtube.com/playlist?list=PLWKjhJtqVAbluXJKKbCIb4xd7fcRkpzoz) offers the perfect introduction to the topic at hand. In each folder I try to develop the games on my own, one step at a time, and to then complete the course assignment.
+[CS50's Introduction to Game Development](https://youtube.com/playlist?list=PLWKjhJtqVAbluXJKKbCIb4xd7fcRkpzoz) offers the perfect introduction to the topic. In each folder I try to develop the games on my own, one step at a time, and to then complete the course assignment.
 
 ### [00 Pong](https://github.com/borntofrappe/game-development/tree/master/00%20Pong)
 

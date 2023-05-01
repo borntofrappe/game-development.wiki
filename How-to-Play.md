@@ -1,6 +1,6 @@
 ## Lua and Love2D
 
-- download [Love2D](https://love2d.org/#download)
+Download [Love2D](https://love2d.org/#download) and you have a few options:
 
 1. from the command line
 

@@ -1,3 +1,5 @@
-Wishlist game
+## Practice games
+
+### Wishlist
 
 - [ ] Goal keep

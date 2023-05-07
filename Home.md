@@ -4,7 +4,7 @@
 
 ## [CS50 Games](https://youtube.com/playlist?list=PLWKjhJtqVAbluXJKKbCIb4xd7fcRkpzoz)
 
-In each folder I develop the games on my own, one step at a time, and then complete the course assignment.
+> recreated with the CS50 course
 
 ### [00 Pong](https://github.com/borntofrappe/game-development/tree/master/00%20Pong)
 
@@ -90,7 +90,9 @@ Pokemon with a state stack, turn-based battles and RPG mechanics. The assignment
 
 </details>
 
-## Practice Games
+## Practice Games - Gen 1
+
+> developed between Jun 6, 2021 and Sep 15, 2021
 
 ### [Touch Pong](https://github.com/borntofrappe/game-development/tree/master/Practice/Touch%20Pong)
 
@@ -365,5 +367,21 @@ Go the distance and record a high score. Jump and duck to avoid blocking obstacl
 <summary><b>Chrome Dino</b></summary>
 
 ![](https://github.com/borntofrappe/game-development/blob/main/Practice/Chrome%20Dino/chrome-dino.gif)
+
+</details>
+
+## Practice Games - Gen 2
+
+> developed between May 5, 2023 and present time
+
+### [Pong AI](https://github.com/borntofrappe/game-development/tree/master/Practice/Pong%20AI)
+
+A "game" of pong for two AI-controlled paddles. You pick a side to support and receive the puck first.
+
+<details>
+
+<summary><b>Pong AI</b></summary>
+
+![](https://github.com/borntofrappe/game-development/blob/main/Practice/Pong%20AI/pong-ai.gif)
 
 </details>

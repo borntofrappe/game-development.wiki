@@ -385,3 +385,15 @@ A "game" of pong for two AI-controlled paddles. You pick a side to support and r
 ![](https://github.com/borntofrappe/game-development/blob/main/Practice/Pong%20AI/pong-ai.gif)
 
 </details>
+
+### [Side Operation](https://github.com/borntofrappe/game-development/tree/main/Practice/Side%20Operation)
+
+Try to avoid the walls as you are subject to a variable force of gravity, pulling you on either side.
+
+<details>
+
+<summary><b>Side Operation</b></summary>
+
+![](https://github.com/borntofrappe/game-development/blob/main/Practice/Side%20Operation/side-operation.gif)
+
+</details>

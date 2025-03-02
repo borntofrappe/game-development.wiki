@@ -1,10 +1,10 @@
-# game-development
+# Game development
 
 > game development developing games
 
 ## [CS50 Games](https://youtube.com/playlist?list=PLWKjhJtqVAbluXJKKbCIb4xd7fcRkpzoz)
 
-> recreated with the CS50 course
+> games recreated for CS50 course
 
 ### [00 Pong](https://github.com/borntofrappe/game-development/tree/main/00%20Pong)
 
@@ -90,37 +90,9 @@ Pokemon with a state stack, turn-based battles and RPG mechanics. The assignment
 
 </details>
 
-## Practice Games - Gen 2
+## Practice Games
 
-> developed between May 5, 2023 and present time
-
-### [Pong AI](https://github.com/borntofrappe/game-development/tree/main/Practice/Pong%20AI)
-
-A "game" of pong for two AI-controlled paddles. You pick a side to support and receive the puck first.
-
-<details>
-
-<summary><b>Pong AI</b></summary>
-
-![](https://github.com/borntofrappe/game-development/blob/main/Practice/Pong%20AI/pong-ai.gif)
-
-</details>
-
-### [Side Operation](https://github.com/borntofrappe/game-development/tree/main/Practice/Side%20Operation)
-
-Try to avoid the walls as you are subject to a variable force of gravity, pulling you on either side.
-
-<details>
-
-<summary><b>Side Operation</b></summary>
-
-![](https://github.com/borntofrappe/game-development/blob/main/Practice/Side%20Operation/side-operation.gif)
-
-</details>
-
-## Practice Games - Gen 1
-
-> developed between Jun 6, 2021 and Sep 15, 2021
+> games developed to practice the concepts introduced in CS50 course
 
 ### [Touch Pong](https://github.com/borntofrappe/game-development/tree/main/Practice/Touch%20Pong)
 
@@ -395,5 +367,33 @@ Go the distance and record a high score. Jump and duck to avoid blocking obstacl
 <summary><b>Chrome Dino</b></summary>
 
 ![](https://github.com/borntofrappe/game-development/blob/main/Practice/Chrome%20Dino/chrome-dino.gif)
+
+</details>
+
+## Practice Games 2
+
+> games developed to practice after a prolonged delay
+
+### [Pong AI](https://github.com/borntofrappe/game-development/tree/main/Practice/Pong%20AI)
+
+A "game" of pong for two AI-controlled paddles. You pick a side to support and receive the puck first.
+
+<details>
+
+<summary><b>Pong AI</b></summary>
+
+![](https://github.com/borntofrappe/game-development/blob/main/Practice/Pong%20AI/pong-ai.gif)
+
+</details>
+
+### [Side Operation](https://github.com/borntofrappe/game-development/tree/main/Practice/Side%20Operation)
+
+Try to avoid the walls as you are subject to a variable force of gravity, pulling you on either side.
+
+<details>
+
+<summary><b>Side Operation</b></summary>
+
+![](https://github.com/borntofrappe/game-development/blob/main/Practice/Side%20Operation/side-operation.gif)
 
 </details>
